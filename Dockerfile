@@ -13,7 +13,7 @@ ARG IS_DEFAULT_BASE
 FROM --platform=${BUILDPLATFORM} ${BASE_IMG}:${BASE_TAG} AS build
 
 # depName=LukeMathWalker/cargo-chef datasource=github-releases
-ARG CARGO_CHEF_VERSION="v0.1.78"
+ARG CARGO_CHEF_VERSION="v0.1.79"
 ARG TARGETPLATFORM
 ARG BUILDPLATFORM
 
